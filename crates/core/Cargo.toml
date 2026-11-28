@@ -1,0 +1,7 @@
+[package]
+name = "frame-core"
+version.workspace = true
+edition.workspace = true
+
+# Intentionally dependency-free: document model + editor logic, no GPU, no windowing.
+# Everything here is unit-testable headless.

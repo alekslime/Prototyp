@@ -1,0 +1,9 @@
+[package]
+name = "frame-sync"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+frame-core = { path = "../core" }
+loro = "1.19"
